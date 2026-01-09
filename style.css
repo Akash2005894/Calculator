@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+.app {
+    background: rgba(20, 25, 45, 0.9);
+    padding: 30px;
+    border-radius: 25px;
+    box-shadow: 0 0 40px rgba(0,255,255,0.2);
+    text-align: center;
+    width: 380px;
+    color: #e0f7fa;
+    backdrop-filter: blur(8px);
+}
+
+.subtitle {
+    color: #9be7ff;
+}
+
+.hidden {
+    display: none;
+}
+
+#display, #stringInput {
+    width: 100%;
+    height: 50px;
+    border-radius: 14px;
+    border: none;
+    font-size: 20px;
+    padding: 10px;
+    margin-bottom: 12px;
+    background: #0b132b;
+    color: #ffffff;
+    box-shadow: inset 0 0 10px rgba(0,255,255,0.2);
+}
+
+.buttons, .string-buttons {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+}
+
+.buttons {
+    grid-template-columns: repeat(4, 1fr);
+}
+
+button {
+    height: 48px;
+    border-radius: 12px;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #1f4068, #162447);
+    color: #e0f7fa;
+    box-shadow: 0 0 10px rgba(0,255,255,0.15);
+    transition: 0.2s ease;
+}
+
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 0 18px rgba(0,255,255,0.4);
+}
+
+.equal {
+    background: linear-gradient(135deg, #00f5d4, #0bbcd6);
+    color: #003b36;
+}
+
+.clear {
+    background: linear-gradient(135deg, #ff416c, #ff4b2b);
+    color: #fff;
+}
+
+.op {
+    background: linear-gradient(135deg, #7f5af0, #6246ea);
+}
+
+.func {
+    background: linear-gradient(135deg, #f72585, #b5179e);
+}
+
+.wide {
+    grid-column: span 4;
+    background: linear-gradient(135deg, #00b4d8, #0077b6);
+}
+
+#stringResult {
+    margin-top: 12px;
+    width: 100%;
+    height: 80px;
+    border-radius: 14px;
+    border: none;
+    padding: 10px;
+    font-size: 14px;
+    background: #0b132b;
+    color: #ffffff;
+    box-shadow: inset 0 0 10px rgba(0,255,255,0.2);
+}
+
+.switch {
+    margin-top: 15px;
+    width: 100%;
+    height: 48px;
+    border-radius: 14px;
+    background: linear-gradient(135deg, #ffbe0b, #fb5607);
+    color: #3a1f00;
+    font-size: 16px;
+    font-weight: bold;
+    box-shadow: 0 0 15px rgba(255,190,11,0.4);
+}
